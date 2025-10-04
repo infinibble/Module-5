@@ -1,0 +1,65 @@
+
+
+There are 6 cards which are different categories, each of cards has 5 clues on the back with different money amount, $200, $400, $600, $800, $1000
+
+First all contestants roll the dice to determine who is the player in control of the board, who has the right to choose the category and money amount.
+
+Then the host reads the clue aloud, all contestants race to be the first player to answer the question. Contestants must give their response in form of a question.
+
+If the contestant gets that response correct they win that money. However, if the contestant gets the response incorrect, then the other contestants will race to see who can answer the clue next. Continue this process until a contestant gets a correct response or all contestants have given an incorrect response, or time runs out. Afterwards, the host will read aloud answer to that clue to contestants. The contestant who give wrong answer will lose that amount of money. A contestant can only get as low as $0 for a balance. If a contestant loses money when they have no money at all they don't lose anything. The contestant who gives correct response to the previous clue chooses the next one amongst these cards.
+
+
+Continue doing this until all 30 clues have been completed
+
+
+
+Game Setup
+
+There are 6 category cards, each with 5 clues on the back, valued at $200, $400, $600, $800, and $1000.
+
+In total, there are 30 clues in the game.
+
+Step 1: Determining Control
+
+All contestants roll a die to decide who will be the initial Player in Control of the Board.
+
+The Player in Control has the right to select a category and a dollar amount.
+
+Step 2: Reading the Clue
+
+The host reads the selected clue aloud.
+
+All contestants may buzz in (or race to answer) to attempt the clue.
+
+Contestants must phrase their response in the form of a question.
+
+Step 3: Answering the Clue
+
+Correct Response
+
+The contestant earns the corresponding dollar amount.
+
+That contestant becomes the new Player in Control of the Board and selects the next clue.
+
+Incorrect Response
+
+The contestant loses the corresponding dollar amount (but balances cannot fall below $0).
+
+Other contestants may buzz in to attempt the clue.
+
+If all contestants are incorrect or time runs out
+
+The host reveals the correct answer.
+
+The Player in Control of the Board remains the same and selects the next clue.
+
+Step 4: Continuing Play
+
+Repeat Steps 2–3 until all 30 clues have been played.
+
+The contestant with the highest total money at the end of the game is declared the winner.
+
+
+
+
+
